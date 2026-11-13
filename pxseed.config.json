@@ -1,0 +1,23 @@
+{
+    "name": "partic2/prebuiltTypescript5d8",
+    "loaders": [
+        {
+            "name": "copyFiles",
+            "include": [
+                "*.js"
+            ]
+        }
+    ],
+    "description": "",
+    "extra": {
+        "partic2/packageManager/registry": {
+            "dependencies": [],
+            "repositories": {
+                "partic2": [
+                    "https://gitee.com/partic/pxseed-${subname}.git",
+                    "https://github.com/partic2/pxseed-${subname}.git"
+                ]
+            }
+        }
+    }
+}
