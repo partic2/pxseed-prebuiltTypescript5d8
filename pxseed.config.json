@@ -8,7 +8,7 @@
             ]
         }
     ],
-    "description": "",
+    "description": "Prebuilt TypeScript 5.x compiler bundle (typescript.js with source-map and node shims plus lib .d.ts files) for running TypeScript compilation inside pxseed runtimes.",
     "extra": {
         "partic2/packageManager/registry": {
             "dependencies": [],
